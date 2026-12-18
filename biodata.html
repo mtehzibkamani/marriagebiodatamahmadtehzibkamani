@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marriage Biodata - Mahmad Tehzib Kamani</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts for Elegant Serif, Arabic Calligraphy & Clean Body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Custom Theme Tokens */
+        :root {
+            --bg-cream: #faf6eb;
+            --bg-card: rgba(255, 253, 248, 0.85);
+            --gold-primary: #b59256;
+            --gold-light: #d9c398;
+            --gold-pale: #efe5ce;
+            --brown-dark: #3b2314;
+            --brown-medium: #5a3c28;
+            --olive-leaf: #8c895b;
+        }
+
+        body {
+            background-color: #e8e1d1;
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            color: var(--brown-dark);
+            margin: 0;
+            padding: 0;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .font-arabic {
+            font-family: 'Amiri', serif;
+            font-weight: 400;
+            letter-spacing: 0;
+            word-spacing: -0.05em;
+            font-feature-settings: "liga" 1, "calt" 1;
+        }
+
+        .font-display {
+            font-family: 'Playfair Display', Georgia, serif;
+        }
+
+        .font-sans-clean {
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* Subtle Damask / Geometric Top Background Pattern */
+        .damask-bg {
+            background-color: var(--bg-cream);
+            background-image: 
+                radial-gradient(circle at 50% 0%, rgba(217, 195, 152, 0.25) 0%, transparent 65%),
+                url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23c8b082' fill-opacity='0.14'%3E%3Cpath d='M30 0l15 30-15 30L15 30 30 0zm0 10L20 30l10 20 10-20-10-20z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        /* Decorative Gold Card */
+        .biodata-card {
+            background: var(--bg-card);
+            border: 1.5px solid var(--gold-light);
+            box-shadow: 0 2px 10px rgba(181, 146, 86, 0.08);
+            border-radius: 14px;
+            position: relative;
+        }
+
+        /* Decorative Name Banner */
+        .name-banner {
+            background: linear-gradient(135deg, #f5ecd6 0%, #ede0c2 50%, #f5ecd6 100%);
+            border: 1.5px solid var(--gold-primary);
+            box-shadow: 0 3px 12px rgba(181, 146, 86, 0.15), inset 0 0 0 3px rgba(255, 255, 255, 0.5);
+            position: relative;
+        }
+
+        /* Icon Circle Badge */
+        .icon-badge {
+            background: linear-gradient(145deg, #d4b47a, #b28c4e);
+            color: #fffdf7;
+            box-shadow: 0 2px 5px rgba(90, 60, 40, 0.2);
+        }
+
+        /* Ornamental Divider */
+        .divider-line {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--gold-primary), transparent);
+        }
+
+        .divider-line-left {
+            height: 1px;
+            background: linear-gradient(90deg, var(--gold-primary), transparent);
+        }
+
+        /* Print Styles for Exact PDF Export */
+        @media print {
+            body {
+                background: none !important;
+                padding: 0 !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .page-container {
+                box-shadow: none !important;
+                margin: 0 !important;
+                width: 100% !important;
+                max-width: 100% !important;
+                border-radius: 0 !important;
+                border: none !important;
+            }
+            @page {
+                size: A4 portrait;
+                margin: 0;
+            }
+        }
+    </style>
+</head>
+<body class="py-4 px-2 sm:py-8 sm:px-4 flex flex-col items-center justify-center min-h-screen">
+
+    <!-- Floating Action Bar (Hidden when printing) -->
+    <div class="no-print mb-5 flex flex-wrap items-center justify-center gap-3 w-full max-w-[820px]">
+        <button onclick="window.print()" class="flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#3b2314] text-[#faf6eb] hover:bg-[#5a3c28] transition shadow-md font-sans-clean text-sm font-medium cursor-pointer">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+            </svg>
+            Print / Save as PDF
+        </button>
+    </div>
+
+    <!-- Main Biodata Canvas (A4 Ratio) -->
+    <main class="page-container damask-bg relative w-full max-w-[820px] min-h-[1060px] shadow-2xl rounded-xl overflow-hidden border border-[#d9c398] flex flex-col justify-between p-6 sm:p-10 md:p-12">
+
+        <!-- Inner Decorative Double Border -->
+        <div class="pointer-events-none absolute inset-3 sm:inset-4 border border-[#d9c398]/80 rounded-lg"></div>
+        <div class="pointer-events-none absolute inset-[18px] sm:inset-[22px] border border-[#b59256]/40 rounded-md"></div>
+
+        <!-- Top Decorative Hanging Lanterns (Left & Right) -->
+        <!-- Left Lantern -->
+        <div class="pointer-events-none absolute top-0 left-6 sm:left-12 w-7 sm:w-9 opacity-90">
+            <svg viewBox="0 0 40 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <line x1="20" y1="0" x2="20" y2="28" stroke="#9e7b3f" stroke-width="1.5"/>
+                <circle cx="20" cy="30" r="3" stroke="#9e7b3f" stroke-width="1.5"/>
+                <path d="M12 42 C12 36, 28 36, 28 42 L31 58 L27 72 L13 72 L9 58 Z" fill="#efe2c4" stroke="#9e7b3f" stroke-width="1.5"/>
+                <path d="M16 44 L15 68 M20 42 L20 69 M24 44 L25 68" stroke="#b59256" stroke-width="1"/>
+                <path d="M13 72 L20 82 L27 72 Z" fill="#b59256"/>
+            </svg>
+        </div>
+        <!-- Right Lantern -->
+        <div class="pointer-events-none absolute top-0 right-6 sm:right-12 w-7 sm:w-9 opacity-90">
+            <svg viewBox="0 0 40 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <line x1="20" y1="0" x2="20" y2="28" stroke="#9e7b3f" stroke-width="1.5"/>
+                <circle cx="20" cy="30" r="3" stroke="#9e7b3f" stroke-width="1.5"/>
+                <path d="M12 42 C12 36, 28 36, 28 42 L31 58 L27 72 L13 72 L9 58 Z" fill="#efe2c4" stroke="#9e7b3f" stroke-width="1.5"/>
+                <path d="M16 44 L15 68 M20 42 L20 69 M24 44 L25 68" stroke="#b59256" stroke-width="1"/>
+                <path d="M13 72 L20 82 L27 72 Z" fill="#b59256"/>
+            </svg>
+        </div>
+
+        <!-- Bottom Left Subtle Mosque Silhouette -->
+        <div class="pointer-events-none absolute bottom-6 left-4 sm:left-8 w-56 sm:w-72 opacity-15">
+            <svg viewBox="0 0 300 130" fill="#8f7240" xmlns="http://www.w3.org/2000/svg">
+                <!-- Minarets -->
+                <rect x="35" y="45" width="8" height="85"/>
+                <path d="M35 45 L39 25 L43 45 Z"/>
+                <rect x="75" y="60" width="7" height="70"/>
+                <path d="M75 60 L78.5 44 L82 60 Z"/>
+                <rect x="218" y="60" width="7" height="70"/>
+                <path d="M218 60 L221.5 44 L225 60 Z"/>
+                <rect x="257" y="45" width="8" height="85"/>
+                <path d="M257 45 L261 25 L265 45 Z"/>
+                <!-- Main Dome -->
+                <path d="M105 90 C105 45, 195 45, 195 90 Z"/>
+                <rect x="148" y="28" width="4" height="18"/>
+                <!-- Crescent -->
+                <path d="M150 18 A 7 7 0 1 0 156 26 A 5.5 5.5 0 1 1 150 18 Z"/>
+                <!-- Side Domes -->
+                <path d="M62 100 C62 78, 102 78, 102 100 Z"/>
+                <path d="M198 100 C198 78, 238 78, 238 100 Z"/>
+                <!-- Base -->
+                <rect x="20" y="90" width="260" height="40"/>
+            </svg>
+        </div>
+
+        <!-- Decorative Floral Corner Accents (Bottom Left & Bottom Right) -->
+        <div class="pointer-events-none absolute -bottom-2 -left-2 w-32 sm:w-44 opacity-80">
+            <svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 150 C30 110, 60 80, 110 60" stroke="#7f7a4d" stroke-width="2" stroke-linecap="round"/>
+                <path d="M35 120 C20 95, 25 75, 45 70 C50 88, 45 110, 35 120 Z" fill="#a29e6f" opacity="0.8"/>
+                <path d="M58 98 C50 75, 65 55, 82 55 C80 75, 72 90, 58 98 Z" fill="#8b885a" opacity="0.75"/>
+                <path d="M40 135 C65 130, 88 115, 95 95 C75 98, 52 112, 40 135 Z" fill="#b7b281" opacity="0.85"/>
+                <circle cx="88" cy="112" r="5" fill="#d9be8c"/>
+                <circle cx="72" cy="128" r="4" fill="#c9a86d"/>
+                <circle cx="110" cy="60" r="6" fill="#e5d0a3"/>
+            </svg>
+        </div>
+        <div class="pointer-events-none absolute -bottom-2 -right-2 w-32 sm:w-44 opacity-80 transform scale-x-[-1]">
+            <svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 150 C30 110, 60 80, 110 60" stroke="#7f7a4d" stroke-width="2" stroke-linecap="round"/>
+                <path d="M35 120 C20 95, 25 75, 45 70 C50 88, 45 110, 35 120 Z" fill="#a29e6f" opacity="0.8"/>
+                <path d="M58 98 C50 75, 65 55, 82 55 C80 75, 72 90, 58 98 Z" fill="#8b885a" opacity="0.75"/>
+                <path d="M40 135 C65 130, 88 115, 95 95 C75 98, 52 112, 40 135 Z" fill="#b7b281" opacity="0.85"/>
+                <circle cx="88" cy="112" r="5" fill="#d9be8c"/>
+                <circle cx="72" cy="128" r="4" fill="#c9a86d"/>
+                <circle cx="110" cy="60" r="6" fill="#e5d0a3"/>
+            </svg>
+        </div>
+
+        <!-- Content Wrapper -->
+        <div class="relative z-10 flex flex-col gap-5 sm:gap-6">
+
+            <!-- HEADER SECTION -->
+            <header class="text-center pt-1 sm:pt-2">
+                <!-- Bismillah Calligraphy -->
+                <p class="font-arabic font-normal text-2xl sm:text-[26px] text-[#3b2314] mb-1.5 leading-snug" dir="rtl" lang="ar">
+                    بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ
+                </p>
+
+                <!-- Small Ornament -->
+                <div class="flex items-center justify-center gap-2 mb-1">
+                    <span class="w-12 sm:w-16 h-[1px] bg-gradient-to-r from-transparent to-[#b59256]"></span>
+                    <span class="text-[#b59256] text-xs">✦</span>
+                    <span class="w-12 sm:w-16 h-[1px] bg-gradient-to-l from-transparent to-[#b59256]"></span>
+                </div>
+
+                <!-- Main Title -->
+                <h1 class="font-display text-4xl sm:text-5xl font-bold text-[#3b2314] tracking-wide">
+                    Marriage Biodata
+                </h1>
+
+                <!-- Tagline -->
+                <p class="text-[11px] sm:text-xs font-sans-clean tracking-[0.28em] uppercase text-[#6e5034] mt-2">
+                    Faith &bull; Family &bull; A Brighter Tomorrow
+                </p>
+
+                <!-- Flanking Quotes Row -->
+                <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 items-center gap-3 px-2 sm:px-6">
+                    <div class="text-center sm:text-left">
+                        <p class="text-[11px] font-sans-clean tracking-[0.18em] uppercase text-[#6e5034] leading-relaxed">
+                            Good People &bull; Better Together
+                        </p>
+                    </div>
+                    <div class="text-center sm:text-right">
+                        <p class="italic text-sm sm:text-[15px] text-[#5a3c28] leading-snug">
+                            "And He created for you from yourselves mates that you may find tranquility in them..."
+                            <span class="not-italic font-sans-clean text-[11px] text-[#8c6d3b] ml-1">(Quran 30:21)</span>
+                        </p>
+                    </div>
+                </div>
+            </header>
+
+            <!-- NAME BANNER -->
+            <div class="flex justify-center mt-1 mb-1">
+                <div class="name-banner rounded-xl px-8 sm:px-14 py-3 text-center w-full max-w-[600px]">
+                    <h2 class="font-display text-2xl sm:text-3xl md:text-[34px] font-bold text-[#3b2314] tracking-wide">
+                        Mahmad Tehzib Kamani
+                    </h2>
+                    <div class="flex items-center justify-center gap-2 mt-1.5">
+                        <span class="w-10 h-[1px] bg-[#b59256]"></span>
+                        <span class="text-[#b59256] text-[10px]">◆</span>
+                        <span class="w-10 h-[1px] bg-[#b59256]"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROFILE DETAILS CARD -->
+            <section class="biodata-card p-5 sm:p-6">
+                <!-- Card Header -->
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="icon-badge w-8 h-8 rounded-full flex items-center justify-center shrink-0">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-display text-base sm:text-lg font-bold tracking-[0.14em] uppercase text-[#3b2314]">
+                        Profile Details
+                    </h3>
+                    <div class="divider-line-left flex-1 ml-2"></div>
+                </div>
+
+                <!-- Two-Column Responsive Grid for Clean Balance without Photo -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-2.5 text-[16px] sm:text-[17px] leading-snug px-1 sm:px-2">
+                    <div class="grid grid-cols-[135px_12px_1fr] items-baseline">
+                        <span class="font-semibold text-[#5a3c28]">Date of Birth</span>
+                        <span class="text-[#8c6d3b]">:</span>
+                        <span class="text-[#2f1b0e]">14 March 2004</span>
+                    </div>
+                    <div class="grid grid-cols-[135px_12px_1fr] items-baseline">
+                        <span class="font-semibold text-[#5a3c28]">Qualification</span>
+                        <span class="text-[#8c6d3b]">:</span>
+                        <span class="text-[#2f1b0e]">BTech (IT)</span>
+                    </div>
+                    <div class="grid grid-cols-[135px_12px_1fr] items-baseline">
+                        <span class="font-semibold text-[#5a3c28]">Height</span>
+                        <span class="text-[#8c6d3b]">:</span>
+                        <span class="text-[#2f1b0e]">5'8"</span>
+                    </div>
+                    <div class="grid grid-cols-[135px_12px_1fr] items-baseline">
+                        <span class="font-semibold text-[#5a3c28]">Occupation</span>
+                        <span class="text-[#8c6d3b]">:</span>
+                        <span class="text-[#2f1b0e]">Software Engineer (freelance)</span>
+                    </div>
+                    <div class="grid grid-cols-[135px_12px_1fr] items-baseline">
+                        <span class="font-semibold text-[#5a3c28]">Marital Status</span>
+                        <span class="text-[#8c6d3b]">:</span>
+                        <span class="text-[#2f1b0e]">Single</span>
+                    </div>
+                    <div class="grid grid-cols-[135px_12px_1fr] items-baseline">
+                        <span class="font-semibold text-[#5a3c28]">Status</span>
+                        <span class="text-[#8c6d3b]">:</span>
+                        <span class="text-[#2f1b0e]">Alhamdulillah</span>
+                    </div>
+                    <div class="grid grid-cols-[135px_12px_1fr] items-baseline">
+                        <span class="font-semibold text-[#5a3c28]">Community</span>
+                        <span class="text-[#8c6d3b]">:</span>
+                        <span class="text-[#2f1b0e]">Khoja Shia Ithna Ashari</span>
+                    </div>
+                    <div class="grid grid-cols-[135px_12px_1fr] items-baseline">
+                        <span class="font-semibold text-[#5a3c28]">Hometown</span>
+                        <span class="text-[#8c6d3b]">:</span>
+                        <span class="text-[#2f1b0e]">Jamnagar, Gujarat</span>
+                    </div>
+                    <div class="grid grid-cols-[135px_12px_1fr] items-baseline">
+                        <span class="font-semibold text-[#5a3c28]">Current Residence</span>
+                        <span class="text-[#8c6d3b]">:</span>
+                        <span class="text-[#2f1b0e]">Ahmedabad, Gujarat</span>
+                    </div>
+                    <div class="grid grid-cols-[135px_12px_1fr] items-baseline">
+                        <span class="font-semibold text-[#5a3c28]">House</span>
+                        <span class="text-[#8c6d3b]">:</span>
+                        <span class="text-[#2f1b0e]">Owned</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FAMILY DETAILS CARD -->
+            <section class="biodata-card p-5 sm:p-6">
+                <!-- Card Header -->
+                <div class="flex items-center gap-3 mb-3.5">
+                    <div class="icon-badge w-8 h-8 rounded-full flex items-center justify-center shrink-0">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-display text-base sm:text-lg font-bold tracking-[0.14em] uppercase text-[#3b2314]">
+                        Family
+                    </h3>
+                    <div class="divider-line-left flex-1 ml-2"></div>
+                </div>
+
+                <div class="space-y-2 text-[16px] sm:text-[17px] leading-snug px-1 sm:px-2">
+                    <div class="grid grid-cols-[120px_14px_1fr] items-baseline">
+                        <span class="font-semibold text-[#5a3c28]">Father</span>
+                        <span class="text-[#8c6d3b]">:</span>
+                        <span class="text-[#2f1b0e]">Rafik Ali AnwarAli Kamani</span>
+                    </div>
+                    <div class="grid grid-cols-[120px_14px_1fr] items-baseline">
+                        <span class="font-semibold text-[#5a3c28]">Mother</span>
+                        <span class="text-[#8c6d3b]">:</span>
+                        <span class="text-[#2f1b0e]">Sana Zahera RafikAli Kamani</span>
+                    </div>
+                    <div class="grid grid-cols-[120px_14px_1fr] items-baseline">
+                        <span class="font-semibold text-[#5a3c28]">Siblings</span>
+                        <span class="text-[#8c6d3b]">:</span>
+                        <span class="text-[#2f1b0e]">Single Child</span>
+                    </div>
+                    <p class="pt-1 text-[#5a3c28] italic">
+                        Parents reside in Jamnagar.
+                    </p>
+                </div>
+            </section>
+
+            <!-- RELIGIOUS CARD -->
+            <section class="biodata-card p-5 sm:p-6">
+                <div class="flex items-center gap-3 mb-3">
+                    <div class="icon-badge w-8 h-8 rounded-full flex items-center justify-center shrink-0">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M21 5c-1.11-.35-2.33-.5-3.5-.5-1.95 0-4.05.4-5.5 1.5-1.45-1.1-3.55-1.5-5.5-1.5S2.45 4.9 1 6v14.65c0 .25.25.5.5.5.1 0 .15-.05.25-.05C3.1 20.45 5.05 20 6.5 20c1.95 0 4.05.4 5.5 1.5 1.35-.85 3.8-1.5 5.5-1.5 1.65 0 3.35.3 4.75 1.05.1.05.15.05.25.05.25 0 .5-.25.5-.5V6c-.6-.45-1.25-.75-2-1zm0 13.5c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5V8c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5v11.5z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-display text-base sm:text-lg font-bold tracking-[0.14em] uppercase text-[#3b2314]">
+                        Religious
+                    </h3>
+                    <div class="divider-line-left flex-1 ml-2"></div>
+                </div>
+                <p class="text-[16px] sm:text-[17px] text-[#2f1b0e] leading-relaxed px-1 sm:px-2">
+                    Alhamdulillah, regular in Namaz, Roza and Quran, and tries to follow Wajibat &amp; Mustahabbat.
+                </p>
+            </section>
+
+            <!-- ABOUT HIM & LOOKING FOR (Two Balanced Cards) -->
+            <div class="grid grid-cols-1 gap-5">
+                <!-- ABOUT HIM CARD -->
+                <section class="biodata-card p-5 sm:p-6">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="icon-badge w-8 h-8 rounded-full flex items-center justify-center shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display text-base sm:text-lg font-bold tracking-[0.14em] uppercase text-[#3b2314]">
+                            About Him
+                        </h3>
+                        <div class="divider-line-left flex-1 ml-2"></div>
+                    </div>
+                    <p class="text-[16px] sm:text-[17px] text-[#2f1b0e] leading-relaxed px-1 sm:px-2">
+                        Tehzib is simple, sincere, religious, down-to-earth and family-oriented. He is soft-natured, respectful and values understanding and good relationships. He enjoys outings, reading, board games, racket sports and spending time with family.
+                    </p>
+                </section>
+
+                <!-- LOOKING FOR CARD -->
+                <section class="biodata-card p-5 sm:p-6">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="icon-badge w-8 h-8 rounded-full flex items-center justify-center shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display text-base sm:text-lg font-bold tracking-[0.14em] uppercase text-[#3b2314]">
+                            Looking For
+                        </h3>
+                        <div class="divider-line-left flex-1 ml-2"></div>
+                    </div>
+                    <p class="text-[16px] sm:text-[17px] text-[#2f1b0e] leading-relaxed px-1 sm:px-2">
+                        A kind, understanding and religious life partner with good Akhlaq, who follows Wajibat and values Mustahabbat.
+                    </p>
+                </section>
+            </div>
+        </div>
+
+        <!-- FOOTER SECTION -->
+        <footer class="relative z-10 text-center mt-8 pt-2 pb-1">
+            <p class="italic text-[15px] text-[#5a3c28] mb-1">
+                Better Deen &nbsp;|&nbsp; Better Character &nbsp;|&nbsp; A Brighter Future
+            </p>
+            <p class="font-sans-clean text-[11px] tracking-[0.18em] uppercase text-[#7a5b32] mb-2">
+                May Allah Bring Barakah In Our Journey Together
+            </p>
+            <div class="flex items-center justify-center gap-3">
+                <span class="w-16 sm:w-24 h-[1px] bg-gradient-to-r from-transparent to-[#b59256]"></span>
+                <p class="font-sans-clean text-[11px] sm:text-xs tracking-[0.25em] uppercase text-[#6e5034] font-medium">
+                    Two Souls &bull; One Purpose &bull; Inshallah
+                </p>
+                <span class="w-16 sm:w-24 h-[1px] bg-gradient-to-l from-transparent to-[#b59256]"></span>
+            </div>
+        </footer>
+
+    </main>
+
+</body>
+</html>
